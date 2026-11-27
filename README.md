@@ -36,6 +36,109 @@
 Extreme hypermaximalism, Japanese pachinko jackpot aesthetic, Don Quijote POP advertising, Chinese MMORPG VIP UI, ultra-dense infographic, ornate golden frames, rainbow metallic typography, holographic chrome, excessive glitter, visual noise, maximal visual overload, zero negative space, edge-to-edge decoration.
 ```
 
+```
+Reconstruct the attached source image into an extremely exaggerated, ultra-dense hypermaximalist advertisement design.
+
+The overall visual style should feel like a fusion of:
+Japanese pachinko jackpot effects,
+Don Quijote-style overcrowded POP advertising,
+Chinese mobile MMORPG VIP event UI,
+luxury casino promotion graphics,
+and the dramatic reveal sequence of a highest-rarity gacha character.
+
+【Core Direction】
+- Preserve the original image’s aspect ratio, main layout, product shape, key information, and UI structure.
+- However, amplify the presentation into something overwhelmingly luxurious, excessive, celebratory, and visually explosive.
+- It should no longer feel like a normal product page or settings screen, but like a monumental global event celebrating one of the greatest achievements in human history.
+
+【Required Visual Elements】
+- Huge gold 3D headline typography
+- Rainbow chrome, holographic metallic, and iridescent text effects
+- Crowns, laurel wreaths, golden wings, diamonds, crystals, trophies, medals, and ribbon banners
+- Space, galaxies, lightning, explosions, rainbow light beams, lens flares, glitter, spark particles
+- Golden lions, white tigers, goddesses, cute robots, and mascot characters as decorative elements
+- Apply ornate metallic borders, gem-like embellishments, and neon glow effects to every button, panel, and UI element
+- Extremely high saturation, extreme contrast, intense gloss, and dramatic dimensionality
+
+【Information Density】
+- Fill the entire screen with large and small ad copy, feature descriptions, checklists, ranking panels, certification badges, emphasis banners, and callout labels.
+- Eliminate negative space as much as possible; even small gaps should be filled with text, gems, icons, arrows, and decorative details.
+- Repeat key information multiple times using different typographic sizes, colors, shapes, and emphasis styles.
+- Scatter handwritten-style exclamations, doodled hearts, stars, arrows, and enthusiastic annotations naturally throughout the design.
+
+【Factual Accuracy】
+- Use feature descriptions and product/service details that can be verified from the official website or official product information related to the product or service shown in the source image.
+- Do not invent specifications or unverified features.
+- Dense information is encouraged, but factual reliability must be maintained.
+
+【Emotional / Visual Tone】
+- The result should instantly communicate jackpot energy, ultra-VIP exclusivity, mythic rarity, premium celebration, and once-in-history significance.
+- The entire image should become a visual overload spectacle packed with typography, glow, ornament, sparkle, and information noise.
+- Decorate all the way to the edges; there should be virtually zero negative space.
+
+【Strictly Avoid】
+- Minimalism
+- Simple backgrounds
+- Wide empty margins
+- Muted colors
+- Understated UI styling
+
+Style keywords:
+Extreme hypermaximalism, Japanese pachinko jackpot aesthetic, Don Quijote POP advertising, Chinese MMORPG VIP UI, ultra-dense infographic, ornate golden frames, rainbow metallic typography, holographic chrome, excessive glitter, visual noise, maximal visual overload, zero negative space, edge-to-edge decoration.
+```
+
+```
+添付された元画像をベースに、極端に誇張された“超高密度ハイパーマキシマリズム広告デザイン”へ再構成してください。
+
+全体のビジュアルスタイルは、
+「日本のパチンコの大当たり演出」
+「ドン・キホーテの過密POP広告」
+「中国モバイルMMORPGのVIPイベント画面」
+「超高級カジノ広告」
+「ガチャゲームにおける最高レアキャラ登場演出」
+これらをすべて融合したような、圧倒的に派手で情報量過多な世界観にしてください。
+
+【基本方針】
+- 元画像のアスペクト比、主要レイアウト、製品の外形、核心情報、UI要素は維持すること。
+- ただし、全体の演出は徹底的に豪華・過剰・祝祭的に増幅すること。
+- 一般的な商品紹介や設定画面ではなく、「人類史上最大の偉業を祝う世界的記念イベント」のように見せること。
+
+【必須ビジュアル要素】
+- 巨大な金色の3D立体文字
+- 虹色クローム、ホログラフィック、メタリックなタイポグラフィ
+- 王冠、月桂冠、黄金の翼、ダイヤモンド、クリスタル、トロフィー、勲章、リボンバナー
+- 宇宙、銀河、雷、爆発、虹色の光線、レンズフレア、きらめく粒子、グリッター
+- 黄金の獅子、白虎、女神、かわいいロボット、マスコットキャラクター
+- すべてのボタン、パネル、UI要素に豪華な金属フレーム、ネオン発光、宝石のような装飾を加えること
+- 超高彩度、超高コントラスト、極端な光沢感、強い立体感
+
+【情報密度】
+- 画面全体を、大きな見出し、小さな注釈、機能説明、チェックリスト、ランキング表、認証バッジ、強調バナー、比較ポイントなどで隙間なく埋めること。
+- 余白は極限まで排除し、小さな空間にも文字、宝石、アイコン、矢印、装飾を追加すること。
+- 同じ情報を、サイズ・色・形の異なるタイポグラフィで何度も反復強調すること。
+- 手書き風の感嘆表現（例：「すごい！」「激アツ！」「超人気！」）、小さなハート、星、矢印、落書き風マークを自然に散りばめること。
+
+【情報の正確性】
+- 元画像に登場する製品またはサービスについて、公式ホームページ等で確認できる機能・特徴を参考にして配置すること。
+- 未確認の仕様や存在しない機能は捏造しないこと。
+- 情報は多くてもよいが、信頼できる内容を優先すること。
+
+【演出トーン】
+- 一目見ただけで“ジャックポット”“期間限定超VIP”“世界級プレミアム”“神話級アップグレード”のような熱狂と祝祭感が伝わること。
+- 画面全体が、視覚ノイズ・装飾・タイポグラフィ・発光表現で溢れる“視覚的情報爆発”になること。
+- 端から端まで装飾が入り、ネガティブスペースはほぼゼロにすること。
+
+【絶対条件 / 禁止事項】
+- ミニマルデザイン禁止
+- シンプルな背景禁止
+- 広い余白禁止
+- 地味な配色禁止
+- 控えめなUI処理禁止
+
+キーワード:
+Extreme hypermaximalism, Japanese pachinko jackpot aesthetic, Don Quijote POP advertising, Chinese MMORPG VIP UI, ultra-dense infographic, ornate golden frames, rainbow metallic typography, holographic chrome, excessive glitter, visual noise, maximal visual overload, zero negative space, edge-to-edge decoration.
+```
+
 이걸로도 부족하면
 
 ```
