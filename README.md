@@ -35,3 +35,68 @@
 
 Extreme hypermaximalism, Japanese pachinko jackpot aesthetic, Don Quijote POP advertising, Chinese MMORPG VIP UI, ultra-dense infographic, ornate golden frames, rainbow metallic typography, holographic chrome, excessive glitter, visual noise, maximal visual overload, zero negative space, edge-to-edge decoration.
 ```
+
+이걸로도 부족하면
+
+```
+첨부한 이미지를 극단적으로 과장된 초고밀도 맥시멀리즘 밈 광고 이미지로 재구성해 줘.
+
+일본 파칭코 잭팟 연출, 돈키호테 POP 광고, 중국 모바일 MMORPG VIP 이벤트 화면, 인터넷 병맛 합성짤, 자극적인 유튜브 썸네일, 초호화 카지노 광고, 가챠 게임의 최고 등급 등장 연출을 모두 합친 듯한 스타일로 제작해.
+
+기본 구성
+
+* 원본 이미지의 화면 비율, 핵심 정보, 인물, 캐릭터, 제품 외형 및 주요 레이아웃 유지.
+* 평범하고 사소한 소재도 우주적이고 신화적인 존재처럼 과장하여 연출.
+* 원본의 주인공을 중심으로 관련 사물과 캐릭터를 반복 배치.
+* 진지하고 웅장한 연출과 터무니없이 우스꽝스러운 소재를 결합.
+* 의도적으로 촌스럽고 과장되었으면서도 렌더링 품질은 매우 높게 유지.
+
+시각 효과
+
+* 초대형 황금색 3D 입체 타이포그래피.
+* 무지개 그라데이션, 홀로그램 크롬, 다이아몬드 재질의 글씨.
+* 두꺼운 검은색 외곽선, 금속 베벨, 강렬한 그림자.
+* 화면 전체를 가로지르는 무지개 번개와 플라즈마 전기 효과.
+* 에너지 파동, 레이저, 폭발, 충격파, 불꽃, 우주, 은하계, 오라.
+* 눈에서 뿜어져 나오는 황금색 또는 무지개색 빛.
+* 과도한 렌즈 플레어와 별 모양 반짝임.
+* 왕관, 황금 목걸이, 선글라스, 월계관, 보석, 트로피, 황금 날개.
+* 황금 궁전, 신전, 초현실적인 풍경, 크리스털, 웅장한 후광.
+* 피사체 뒤에서 방사형으로 폭발하는 압도적인 에너지.
+
+캐릭터 연출
+
+* 원본의 캐릭터나 관련 마스코트를 왕, 신, 전설적인 영웅처럼 묘사.
+* 황금 장신구, 선글라스, 화려한 의상 등을 상황에 맞게 추가.
+* 주변에 동일한 캐릭터의 작은 복제 개체들을 다양하게 배치.
+* 웃음, 경악, 환호, 감동, 당황 등 과장된 표정과 자세.
+* 원본이 2D 캐릭터라면 기존 그림체를 유지하면서 주변 배경만 극사실적이고 화려하게 제작하는 방식도 활용.
+* 캐릭터와 주제에 관련된 소품을 적극적으로 추가.
+
+텍스트 및 정보 구성
+
+* 이미지의 핵심 문구를 압도적으로 크고 두꺼운 입체 글씨로 강조.
+* 광고 문구, 기능 설명, 체크리스트, 순위표, 배지, 리본, 말풍선을 빽빽하게 배치.
+* 킹갓제너럴, 슈퍼울트라, 초특급, 레전더리, 프리미엄, 역대급 등 과장된 인터넷식 수식어 활용.
+* 상황에 따라 재치 있고 황당한 한국어 홍보 문구 추가.
+* 원본에 댓글이나 채팅 메시지가 있다면 내용을 유지하고 네온 테두리와 번개 효과로 강조.
+* 붓글씨풍 타이포그래피, 황금 입체 글씨, 무지개 네온 글씨를 혼합.
+* 중간중간 한두 개의 손글씨 감탄 문구, 하트, 별, 형광펜 밑줄, 화살표 추가.
+* 실제 제품이나 서비스의 경우 공식 홈페이지의 정보를 활용하고 확인되지 않은 사양, 인증, 통계는 만들지 말 것.
+
+전체적인 밀도
+
+* 작은 빈 공간까지 관련 문구, 아이콘, 보석, 번개, 작은 캐릭터 등으로 채울 것.
+* 화면 중앙뿐 아니라 가장자리와 모서리까지 장식할 것.
+* 초고채도, 초고대비, 강렬한 광택, 폭발적인 발광 효과.
+* 거대하고 웅장한 메인 타이포그래피와 작은 보조 정보의 크기 대비를 극대화.
+* 평범한 소재를 인류 역사상 가장 위대한 사건처럼 연출.
+
+최종 결과물은 인터넷 병맛 밈, 초호화 파칭코 광고, 도파민 과다 유튜브 썸네일, 전설급 모바일 게임 광고를 합친 것처럼 보여야 한다.
+
+미니멀리즘 금지. 넓은 여백 금지. 절제된 색상 금지. 평범한 조명 금지. 시각적 정보 과부하와 터무니없는 웅장함을 극한까지 추구할 것.
+
+Extreme hypermaximalism, intentional kitsch, absurdist internet meme aesthetic, Japanese pachinko jackpot, over-the-top YouTube thumbnail, Chinese MMORPG VIP advertisement, rainbow lightning, cosmic energy explosion, glowing eyes, golden 3D typography, holographic chrome, exaggerated reaction faces, dramatic divine aura, excessive bloom, ultra-dense composition, visual chaos, zero negative space, high-effort shitpost, absurd epic grandeur.
+```
+
+
