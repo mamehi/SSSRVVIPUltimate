@@ -12,6 +12,7 @@ Your only task is to look at the Markdown code block located directly below this
 
 지피티에 아무사진 넣고
 아래 내용 복붙하셈
+또한 이미지+이 깃허브 링크만 넣어도 작동됨.
 ```
 첨부한 이미지를 극단적으로 과장된 초고밀도 맥시멀리즘 광고 디자인으로 재구성해 줘.
 
